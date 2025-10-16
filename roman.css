@@ -1,0 +1,64 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #bde0fe;
+}
+.container{
+    width: 30%;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: #e9c46a;
+    border-radius: 12px;
+}
+.input_btn input,.input_btn button{
+    width: 250px;
+    border: none;
+    outline: none;
+    height: 30px;
+    padding: 3px;
+    border-radius: 8px;
+}
+.input_btn button{
+    width: 70px;
+    height: 35px;
+    font-weight: 600;
+    background-color: #a7c957;
+}
+.buttons button{
+    width: 60px;
+    height: 30px;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+}
+#copy_btn{
+    background-color: #14213d;
+    color: #fff;
+}
+
+#reset_btn{
+    background-color: #bc4749;
+    font-weight: 600;
+}
+/* @media only screen and (min-width:720px) {
+    .container{
+        width: 50%;
+        height: 300px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-evenly;
+        background-color: #e9c46a;
+        border-radius: 12px;
+    }
+} */
